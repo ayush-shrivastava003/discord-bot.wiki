@@ -1,6 +1,8 @@
 # moistpotato's bot
 moistpotato's bot is a template for new programmers like myself to program a Discord bot! It's written entirely in Python for simplicity. It features basic functions, a connection to the Reddit and Google APIs, and is designed to be as user-friendly as possible. This will cover everything you need to know about the bot.
 
+Invite the bot [here](https://discord.com/oauth2/authorize?client_id=806934438738264114&scope=bot) 
+
 ## table of contents
 * [developers - setting up the bot](https://github.com/moistpotato9873/moistpotatos-bot/wiki/#developers---setting-up-the-bot)
 * [faq](https://github.com/moistpotato9873/moistpotatos-bot/wiki/#faq)
@@ -109,6 +111,14 @@ Next, run `main.py` using the terminal command.
 *For Windows:* `py main.py`
 
 If you're encountering an error that says that "py" or "python3" is not recognized, make sure you have installed Python properly. In the installer it will ask you if you want to add it to the environment variables.
+
+#### invite your bot
+
+The basic layout of a bot invite link is this:
+
+    https://discord.com/oauth2/authorize?client=yourbotidhere&scope=bot
+
+You can get your bot's ID under the general information tab for your application.
 
 ## faq
 
