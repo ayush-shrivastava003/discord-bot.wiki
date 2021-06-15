@@ -29,21 +29,61 @@ Once you've followed all the instructions in the rules section, download the lat
 You'll need to register a discord bot and a reddit bot in order to access their APIs. Let's start with Discord:
 
 1. Go to https://discord.com/developers
-2. 
+
+2. Click "New Application"
+
+![new-app](https://cdn.discordapp.com/attachments/808703949720387584/854455994233651261/unknown.png)
+
+3. Enter the name of your bot and click "Create"
+
+![create-button](https://cdn.discordapp.com/attachments/808703949720387584/854456315429912617/unknown.png)
+
+4. In your new application, navigate to the "Bot" tab and add a new bot.
+
+![new-bot](https://cdn.discordapp.com/attachments/808703949720387584/854456527997239296/unknown.png)
+
+5. Add an icon and username for your bot.
+
+![icon](https://cdn.discordapp.com/attachments/808703949720387584/854455631028027392/unknown.png)
+
+6. Under your bot's username, copy the token. You'll need this later.
+
+![token](https://cdn.discordapp.com/attachments/808703949720387584/854459238399213618/unknown.png)
+
+6. Make sure these settings match yours:
+
+![settings](https://cdn.discordapp.com/attachments/808703949720387584/854455312895705088/Screenshot_2021-06-15_162012.jpg)
 
 Now for Reddit:
 
 1. Go to https://old.reddit.com/prefs/apps
-2. 
+
+2. Create a new app. Enter the name and select "script".
+
+![new-app](https://cdn.discordapp.com/attachments/808703949720387584/854457331978076240/unknown.png)
+
+3. Click "create app"
+
+4. Under "developed applications", find your app and click "edit"
+
+![edit](https://cdn.discordapp.com/attachments/808703949720387584/854458439304609873/Screenshot_2021-06-15_163201.jpg)
+
+5. Your client ID and secret will show (ID indicated in red, secret in blue). Copy those for later.
+
+![id-and-secret](https://cdn.discordapp.com/attachments/808703949720387584/854458962661736478/Screenshot_2021-06-15_163438.jpg)
+
+6. Construct a user agent. According to the [Reddit API rules](https://github.com/reddit-archive/reddit/wiki/API#rules), you need a user agent to be able to access their API. The page I linked tells you how to make one.
+
+This should be everything you need for registering Discord and Reddit bots.
 
 #### include your bot information
 
 Navigate to the /res/ folder and create a new file called "config.json". You'll need a few things for this (not in any specific order, but they all need to be there):
 
-* The token for your Discord bot
-* The client ID for your Reddit bot
-* The client secret for your Reddit bot
-* The user agent for your Reddit bot
+* The token for your Discord bot (step 6)
+* The client ID for your Reddit bot (step 4 and 5)
+* The client secret for your Reddit bot (step 4 and 5)
+* The user agent for your Reddit bot (step 6)
 * Your Reddit username
 * Your Reddit password
 
@@ -51,16 +91,17 @@ Once again, remember to add this file to .gitignore if you're uploading it to Gi
 
 #### start up the bot
 
-Go to your terminal and type:
+Go to your terminal and type the absolute path to the source folder.
 
-    cd (...)/moistpotatos-bot/src/
+    cd "~/projects/moistpotatos-bot/src/"
 
-Replace the ellipsis for the path to /moistpotatos-bot/. This will let you enter a terminal command without giving the full path of the file. The next command will depend on your OS.
+Next, run `main.py` using the terminal command.
 
 *For Mac or Linux:* `python3 main.py`
+
 *For Windows:* `py main.py`
 
-If you're encountering an error that says that "py" or "python3" is not recognized, make sure you have installed Python properly.
+If you're encountering an error that says that "py" or "python3" is not recognized, make sure you have installed Python properly. In the installer it will ask you if you want to add it to the environment variables.
 
 ### user
 
