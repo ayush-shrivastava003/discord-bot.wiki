@@ -25,6 +25,8 @@ v0.9.0 is here! This is the update just before the fully-ready release, and I've
 * Improved help command by organizing commands into an embed.
 * Improved ping command by rounding the milliseconds.
 
+There are absolutely still problems with the new currency functions. Right now there's no limit to working, and I still need to work on a shop. In addition, you cannot withdraw money from the bank. This will all be fixed before v1.0.0.
+
 ## developers - setting up the bot
 
 This bot is designed with simplicity in mind. I'm definitely not the best programmer, but I have tried my best to make this as simple and easy as possible to set up. I'll go over how to do this.
